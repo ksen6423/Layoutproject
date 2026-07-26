@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Магазин товаров</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.3/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+    <style>
+        .button-class {
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body class="d-flex w-100">
+    <div class="col-2 bg-dark vh-100 pe-0">
+        <nav class="nav nav-pills flex-sm-row">
+            <div class="row">
+                <div class="col-4">
+                    <div class="card mt-4 ms-4" style="width: 2rem; height: 2rem">
+                        <div class="card-body pt-0 pb-0 ps-2 pe-0">
+                            <h4>B</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <div class="col-8 ps-0">
+                    <i class="bi bi-house-door"></i>
+                    <h4 class="text-light mt-6">Меню</h4>
+                </div>
+                   <ul>
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">
+                          <i class="bi bi-house"></i> Главная
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link bg-dark text-white" href="#">
+                          <i class="bi bi-journal"></i> Категории
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link bg-dark text-white" href="#">
+                          <i class="bi bi-card-checklist"></i> Заказы
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link bg-dark text-white" href="#">
+                          <i class="bi bi-person"></i> Контакты
+                        </a>
+                      </li>
+                    </ul>
+                         <div class="dropup-center dropdown position-absolute bottom-0 start-0 mb-3 ms-3">
+                          <button class="btn btn-secondary dropdown-toggle bg-dark text-white" type="button"
+                                  id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                              <i class="bi bi-circle "></i>
+                           Пользователь
+                          </button>
+                          <ul class="dropdown-menu dropdown-menu-start" aria-labelledby="dropdownMenuButton">
+                            <li><a class="dropdown-item bg-dark text-white" href="#">Профиль</a></li>
+                            <li><a class="dropdown-item bg-dark text-white" href="#">Выход</a></li>
+                          </ul>
+                       </div>
+                </nav>
+            </div>
+<div id="sidebar"></div>
+<div class="content">
+    <div class="col-10">
+        <div class="row text-center mt-5 mb-5">
+            <h1>Каталог</h1>
+        </div>
+        </div>
+        <div class="album py-5 bg-light">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg class="bd-placeholder-img card-img-top" width="100%" height="225"
+                                 xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Заполнитель: Миниатюра"
+                                 preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title>
+                                <rect width="100%" height="100%" fill="#55595c"></rect>
+                                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+                            </svg>
+                            <div class="card-body">
+                                <p class="card-text"><font dir="auto" style="vertical-align: inherit;"><font dir="auto"
+                                    style="vertical-align: inherit;">This is a wider card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</font></font>
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary"><font dir="auto"
+                                                style="vertical-align: inherit;"><font
+                                                dir="auto" style="vertical-align: inherit;">View</font></font></button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary"><font dir="auto"
+                                                style="vertical-align: inherit;"><font
+                                                dir="auto" style="vertical-align: inherit;">Edit</font></font>
+                                        </button>
+                                    </div>
+                                    <small class="text-muted"><font dir="auto" style="vertical-align: inherit;"><font
+                                            dir="auto" style="vertical-align: inherit;">9 mins</font></font></small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg class="bd-placeholder-img card-img-top" width="100%" height="225"
+                                 xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Заполнитель: Миниатюра"
+                                 preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title>
+                                <rect width="100%" height="100%" fill="#55595c"></rect>
+                                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+                            </svg>
+                            <div class="card-body">
+                                <p class="card-text"><font dir="auto" style="vertical-align: inherit;"><font dir="auto"
+                                    style="vertical-align: inherit;">This is a wider card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</font></font>
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary"><font dir="auto"
+                                                style="vertical-align: inherit;"><font
+                                                dir="auto" style="vertical-align: inherit;">View</font></font></button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary"><font dir="auto"
+                                                style="vertical-align: inherit;"><font
+                                                dir="auto" style="vertical-align: inherit;">Edit</font></font>
+                                        </button>
+                                    </div>
+                                    <small class="text-muted"><font dir="auto" style="vertical-align: inherit;"><font
+                                            dir="auto" style="vertical-align: inherit;">9 mins</font></font></small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg class="bd-placeholder-img card-img-top" width="100%" height="225"
+                                 xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Заполнитель: Миниатюра"
+                                 preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title>
+                                <rect width="100%" height="100%" fill="#55595c"></rect>
+                                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+                            </svg>
+                            <div class="card-body">
+                                <p class="card-text"><font dir="auto" style="vertical-align: inherit;"><font dir="auto"
+                                    style="vertical-align: inherit;">This is a wider card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</font></font>
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary"><font dir="auto"
+                                                style="vertical-align: inherit;"><font
+                                                dir="auto" style="vertical-align: inherit;">View</font></font></button>
+                                        <button type="button" class="btn btn-sm btn-outline-secondary"><font dir="auto"
+                                                style="vertical-align: inherit;"><font
+                                                dir="auto" style="vertical-align: inherit;">Edit</font></font>
+                                        </button>
+                                    </div>
+                                    <small class="text-muted"><font dir="auto" style="vertical-align: inherit;"><font
+                                            dir="auto" style="vertical-align: inherit;">9 mins</font></font></small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
